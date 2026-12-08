@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-08T02:07:12.737010Z",
+  "checked_at": "2026-12-08T18:36:04.977013Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-08T02:07:12.737010Z",
+      "fetched_at": "2026-12-08T18:36:04.977013Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-08T02:07:12.737010Z",
+      "fetched_at": "2026-12-08T18:36:04.977013Z",
       "ok": true
     },
     "FED": {
@@ -189,13 +189,6 @@
       "title": "FOMC Minutes",
       "at": "2026-11-18T19:00:00Z",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "id": "a6fd684a4a2e8be0afcea522",
-      "source": "BLS",
-      "title": "Job Openings and Labor Turnover Survey",
-      "at": "2026-12-01T15:00:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "469cb636fe6543c69c5a1787",
