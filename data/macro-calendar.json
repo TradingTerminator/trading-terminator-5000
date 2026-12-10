@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-09T11:32:05.355658Z",
+  "checked_at": "2026-12-10T03:10:47.318547Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-09T11:32:05.355658Z",
+      "fetched_at": "2026-12-10T03:10:47.318547Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-09T11:32:05.355658Z",
+      "fetched_at": "2026-12-10T03:10:47.318547Z",
       "ok": true
     },
     "FED": {
@@ -196,27 +196,6 @@
       "title": "ISM Manufacturing PMI",
       "at": "2026-12-01T15:00:00Z",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    },
-    {
-      "id": "671faae8a254d20fcde6743e",
-      "source": "BEA",
-      "title": "GDP by County and Personal Income by County",
-      "at": "2026-12-02T13:30:00Z",
-      "url": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "id": "13bdc1bad208a248996a44d8",
-      "source": "BLS",
-      "title": "County Employment and Wages",
-      "at": "2026-12-02T15:00:00Z",
-      "url": "https://www.bls.gov/schedule/"
-    },
-    {
-      "id": "f02ca5d2c8a713a3112abe79",
-      "source": "BLS",
-      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
-      "at": "2026-12-02T15:00:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "6a0b15eb5dfcef1c808dea88",
