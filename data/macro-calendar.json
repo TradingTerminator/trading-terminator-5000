@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-10T03:10:47.318547Z",
+  "checked_at": "2026-12-10T22:54:07.431115Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-10T03:10:47.318547Z",
+      "fetched_at": "2026-12-10T22:54:07.431115Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-10T03:10:47.318547Z",
+      "fetched_at": "2026-12-10T22:54:07.431115Z",
       "ok": true
     },
     "FED": {
@@ -293,6 +293,13 @@
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2026-12-18T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "dd9b373fa13d59659f2a8ee5",
+      "source": "BEA",
+      "title": "Experimental Quarterly Consumer Spending by State",
+      "at": "2026-12-18T15:00:00Z",
       "url": "https://www.bea.gov/news/schedule"
     },
     {
@@ -702,9 +709,9 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
-      "id": "4c9322fe669b1f544da889b6",
+      "id": "2e8c1a1d98248712a8993987",
       "source": "BEA",
-      "title": "Gross Domestic Product by County and Personal Income by County",
+      "title": "GDP by County and Personal Income by County",
       "at": "2027-12-01T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
     },
@@ -713,6 +720,13 @@
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-12-07T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "5eda2936c1f149ea09777aa9",
+      "source": "BEA",
+      "title": "Real Consumer Spending by State and Real Personal Income by State",
+      "at": "2027-12-15T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
     }
   ]
