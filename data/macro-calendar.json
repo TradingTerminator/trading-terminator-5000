@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-14T14:15:59.783995Z",
+  "checked_at": "2026-12-15T13:59:36.831983Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-14T14:15:59.783995Z",
+      "fetched_at": "2026-12-15T13:59:36.831983Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-14T14:15:59.783995Z",
+      "fetched_at": "2026-12-15T13:59:36.831983Z",
       "ok": true
     },
     "FED": {
@@ -203,20 +203,6 @@
       "title": "ISM Services PMI",
       "at": "2026-12-03T15:00:00Z",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    },
-    {
-      "id": "67ec704ea810492241e56a47",
-      "source": "BEA",
-      "title": "U.S. International Trade in Goods and Services",
-      "at": "2026-12-08T13:30:00Z",
-      "url": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "id": "4add25512b1e2e71ff3313ac",
-      "source": "BLS",
-      "title": "Productivity and Costs",
-      "at": "2026-12-08T13:30:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "85611c754996f0010a9d58c3",
