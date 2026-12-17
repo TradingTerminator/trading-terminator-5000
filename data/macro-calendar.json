@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-17T13:13:34.853483Z",
+  "checked_at": "2026-12-17T22:09:33.922321Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-17T13:13:34.853483Z",
+      "fetched_at": "2026-12-17T22:09:33.922321Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-17T13:13:34.853483Z",
+      "fetched_at": "2026-12-17T22:09:33.922321Z",
       "ok": true
     },
     "FED": {
@@ -217,27 +217,6 @@
       "title": "FOMC Pressekonferenz",
       "at": "2026-12-09T19:30:00Z",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "id": "71e14e5ac4cf7979a6669134",
-      "source": "BEA",
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State",
-      "at": "2026-12-10T13:30:00Z",
-      "url": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "id": "8314e400d574043865a03340",
-      "source": "BLS",
-      "title": "Consumer Price Index",
-      "at": "2026-12-10T13:30:00Z",
-      "url": "https://www.bls.gov/schedule/"
-    },
-    {
-      "id": "511ad304b0ece9d474186792",
-      "source": "BLS",
-      "title": "Real Earnings",
-      "at": "2026-12-10T13:30:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "62a160d460dbcf24a82e7dc1",
@@ -713,6 +692,34 @@
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2027-12-17T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "ccd79ad258fd8d451c55c7b9",
+      "source": "BEA",
+      "title": "Corporate Profits",
+      "at": "2027-12-22T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "f3dbd29d316a4b4863c0fb68",
+      "source": "BEA",
+      "title": "Gross Domestic Product",
+      "at": "2027-12-22T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "4f59feca13d5673048840411",
+      "source": "BEA",
+      "title": "Gross Domestic Product by State and Personal Income by State",
+      "at": "2027-12-22T13:30:00Z",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "854b223a90c790f97f043c4e",
+      "source": "BEA",
+      "title": "Personal Income and Outlays",
+      "at": "2027-12-22T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
     }
   ]
