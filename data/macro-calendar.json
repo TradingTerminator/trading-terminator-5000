@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-24T06:12:57.221269Z",
+  "checked_at": "2026-12-24T13:59:29.437179Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-24T06:12:57.221269Z",
+      "fetched_at": "2026-12-24T13:59:29.437179Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-24T06:12:57.221269Z",
+      "fetched_at": "2026-12-24T13:59:29.437179Z",
       "ok": true
     },
     "FED": {
@@ -217,13 +217,6 @@
       "title": "FOMC Pressekonferenz",
       "at": "2026-12-09T19:30:00Z",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "id": "a50e6d5f5c57be662f9be4ef",
-      "source": "BLS",
-      "title": "U.S. Import and Export Price Indexes",
-      "at": "2026-12-17T13:30:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "e2b83e4903ba2233e1310b83",
