@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-25T13:55:11.294485Z",
+  "checked_at": "2026-12-25T22:59:01.309445Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-25T13:55:11.294485Z",
+      "fetched_at": "2026-12-25T22:59:01.309445Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-25T13:55:11.294485Z",
+      "fetched_at": "2026-12-25T22:59:01.309445Z",
       "ok": true
     },
     "FED": {
@@ -217,27 +217,6 @@
       "title": "FOMC Pressekonferenz",
       "at": "2026-12-09T19:30:00Z",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "id": "dd9b373fa13d59659f2a8ee5",
-      "source": "BEA",
-      "title": "Experimental Quarterly Consumer Spending by State",
-      "at": "2026-12-18T15:00:00Z",
-      "url": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "id": "efe4ed7a61fc3b6b96c6e7d8",
-      "source": "BLS",
-      "title": "State Employment and Unemployment (Monthly)",
-      "at": "2026-12-18T15:00:00Z",
-      "url": "https://www.bls.gov/schedule/"
-    },
-    {
-      "id": "8c1b92edca9777bfbea4b0d8",
-      "source": "BLS",
-      "title": "Work Experience of the Population (Annual)",
-      "at": "2026-12-18T15:00:00Z",
-      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "4436395a3e1a33682de9474e",
