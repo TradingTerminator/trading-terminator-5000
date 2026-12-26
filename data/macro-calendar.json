@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-26T05:59:09.629153Z",
+  "checked_at": "2026-12-26T13:13:49.045588Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-26T05:59:09.629153Z",
+      "fetched_at": "2026-12-26T13:13:49.045588Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-26T05:59:09.629153Z",
+      "fetched_at": "2026-12-26T13:13:49.045588Z",
       "ok": true
     },
     "FED": {
