@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checked_at": "2026-12-28T06:44:41.505621Z",
+  "checked_at": "2026-12-28T22:32:43.811891Z",
   "coverage": "BLS and BEA scheduled releases only. No Fed, ISM, earnings, forecasts or actual values. Manuell geprüfte ISM-PMI-Termine 2026 und FOMC November/Dezember 2026. Keine Fed-Reden, ISM-Prognoseberichte oder ungeplanten Ereignisse. Keine automatische Aktualisierung dieser beiden Quellen.",
   "sources": {
     "BLS": {
       "url": "https://www.bls.gov/schedule/",
-      "fetched_at": "2026-12-28T06:44:41.505621Z",
+      "fetched_at": "2026-12-28T22:32:43.811891Z",
       "ok": true
     },
     "BEA": {
       "url": "https://www.bea.gov/news/schedule",
-      "fetched_at": "2026-12-28T06:44:41.505621Z",
+      "fetched_at": "2026-12-28T22:32:43.811891Z",
       "ok": true
     },
     "FED": {
@@ -261,11 +261,81 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
+      "id": "b06324d5cb50cef68967ecf1",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-01-05T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "53882ac35f983bb05ce0137e",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-01-07T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "65fd068ab645a6ecb4d46812",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-01-08T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "de214ee85695461f6eaf3f8f",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-01-13T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "7b470cb710ff7ca7ed0e3470",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-01-13T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "20753d64a5104f33f03adcc6",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-01-14T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "8d78c44f3438eca08e95bd7c",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-01-15T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "6877d590a3d6747765279d41",
+      "source": "BLS",
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "at": "2027-01-20T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1e3055d176bd3146adac5d08",
+      "source": "BLS",
+      "title": "Occupational Requirements in the United States",
+      "at": "2027-01-22T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "2b90571ba929ca063a297f35",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-01-26T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d7df003eebf6e4fda249ed7c",
+      "source": "BLS",
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "at": "2027-01-27T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "968029ed1e27c33f687661ae",
@@ -282,11 +352,88 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "2cf15360c49226cfe471389d",
+      "source": "BLS",
+      "title": "Employment Cost Index",
+      "at": "2027-01-29T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "f16a22e798a61d6ff2c5cc2b",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-02-02T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "0e4225900adf47d4925265dc",
+      "source": "BLS",
+      "title": "Union Membership (Annual)",
+      "at": "2027-02-02T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "abf89cf09143fb03cec0b121",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-02-03T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "286dc24e5700291d37554c57",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-02-04T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "adf0531b028e3e706e0726e7",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-02-04T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "2f638f087aa48a7bca61a950",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-02-05T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "3cf9202c26ae5e7223cc791a",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-02-11T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d2b161302219873d6939490f",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-02-11T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "e80bacd3bc2412ef0016a9bb",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-02-12T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "a9165b997db4243b3a21a1f2",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-02-17T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "9f6dd6eafb38956f28aa0ea8",
+      "source": "BLS",
+      "title": "Major Work Stoppages (Annual)",
+      "at": "2027-02-19T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "0b067e9150a84ac57294b0ba",
@@ -303,6 +450,27 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "27ae2f641a04cb7de1318a38",
+      "source": "BLS",
+      "title": "County Employment and Wages",
+      "at": "2027-03-03T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "5211cd419dd27c96c6497214",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-03-04T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "5c9132cccc09793b35107f3e",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-03-05T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "2b6d7ccd85790827b8c46745",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
@@ -310,11 +478,88 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "144f692c9064620b93a6c8d7",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-03-09T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "ec8c607f2364bf6d3ce29ea1",
+      "source": "BLS",
+      "title": "People with a Disability: Labor Force Characteristics",
+      "at": "2027-03-09T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "3bb46f1a4da4d8983ea3da52",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-03-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "e84a85f814cddefd64a1853c",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-03-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "9076caf0ac8d7d3cc86bcbd8",
+      "source": "BLS",
+      "title": "Employer Costs for Employee Compensation",
+      "at": "2027-03-11T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1397e103a1caee155c1f7f31",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-03-12T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d015736cc864370ee6bb5b09",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-03-15T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "e5b589fd7fcf969154fe8953",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-03-17T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "2f5bd5facf76ae005055c57c",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-03-19T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "a6a2cbf15f1d0c13e1dd3bc5",
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2027-03-24T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "4907ae851a47e8e0b3162421",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-03-26T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "0b4b4d740bebbc40cd6f94db",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-03-30T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "e1ac08ed2e515a8b0a1592be",
@@ -345,11 +590,109 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "37f7124a2d8e4d185866a408",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-04-02T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "a91653ba78a8441a5ac991f7",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-04-06T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "2ab96f9835cc0d3e0fd86a20",
+      "source": "BLS",
+      "title": "Employment Situation of Veterans",
+      "at": "2027-04-06T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "e3742a2bd4e3d4433629ec87",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-04-07T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "af7e211f675d0fed6fee192b",
+      "source": "BLS",
+      "title": "Occupational Employment and Wages",
+      "at": "2027-04-08T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "bed31c35c7b5f8d81a0e351f",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-04-13T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "a9f87d66d2da1de75f23167e",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-04-13T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1719aa9e1daf135f82611d64",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-04-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "0bcdf0553b9463196c51da53",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-04-16T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "611da7dc1773617af7448bf1",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-04-20T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "618047ec419305c8c03a9fc1",
+      "source": "BLS",
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "at": "2027-04-20T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1abf4ac99b682c4d704f2039",
+      "source": "BLS",
+      "title": "College Enrollment and Work Activity of High School Graduates",
+      "at": "2027-04-22T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "64982469ea53da4914e0196f",
+      "source": "BLS",
+      "title": "Employment Characteristics of Families",
+      "at": "2027-04-27T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "be35f3d31834b89ca4701f60",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-04-28T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "3727e221aaf4aa91269689f7",
+      "source": "BLS",
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "at": "2027-04-28T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "182bb37eedd897a97ae54b72",
@@ -373,11 +716,81 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "425e6a8d963490802308f437",
+      "source": "BLS",
+      "title": "Employment Cost Index",
+      "at": "2027-04-30T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "76b9b08a34a831a23e936f94",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-05-04T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "7ee2087497958fbd1ec0f7d2",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-05-05T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "39759b02caa60ee1e8b28594",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-05-06T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "72a8bc84ba5d0bc60a6acd8b",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-05-07T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "2505f96141e9856f416904c2",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-05-12T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1202a1ebbed5f77589558648",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-05-12T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "b73e2b5a7bbe82ef6f614c31",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-05-13T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "54b35cde5807210616f156da",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-05-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "9c480640d8b1a6b026d047d9",
+      "source": "BLS",
+      "title": "Labor Force Characteristics of Foreign-born Workers",
+      "at": "2027-05-19T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "76e7ddf9b9aedaf34563baad",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-05-21T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "14f024b6013b504942510ee6",
@@ -401,11 +814,53 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "f06c685c4368b02b155ec8a7",
+      "source": "BLS",
+      "title": "County Employment and Wages",
+      "at": "2027-05-27T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "9a459b5872ce6ffd89280974",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-06-02T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "5b5f3d4dc1ed2d4bf74ea327",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-06-02T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "4538d99179a2bf8d373c9029",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-06-03T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "dccb086e16a106778d144173",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-06-04T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "f4ec1faae46a472505bfaacf",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-06-09T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "9e9e1c40d4b1335e6dbbf8ce",
+      "source": "BLS",
+      "title": "Employer Costs for Employee Compensation",
+      "at": "2027-06-09T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "4b42e3955a0692f076b3618b",
@@ -415,11 +870,53 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "2b090cd5b4202ebb0997217a",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-06-10T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "24405b4f23af4c4aa445eea6",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-06-10T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "5702e20399fda01e3ebc13ce",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-06-11T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "977fd1092532cd6cdded1f2d",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-06-16T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "735a40d5ead3e436b1696932",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-06-22T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "44500c4a1ea6d3040c27b5f2",
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2027-06-24T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "30869e01b9a89236942fa264",
+      "source": "BLS",
+      "title": "American Time Use Survey",
+      "at": "2027-06-24T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "2e7df0d57752ca22b333b9f7",
@@ -450,6 +947,27 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "2d51842ef37bf947d04f2d1f",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-06-29T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "f1150ad8333e462aa74c16dd",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-06-30T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "96e084861e3312d03f311661",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-07-02T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "f016a3c93f0c6674c080771f",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
@@ -464,11 +982,67 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "f7c590bd5ce896dbd1241f47",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-07-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "dd41f277a809e78a27cf86a3",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-07-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "cf01f4468312fcf84753949a",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-07-15T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "ba9c701de755454727ef9600",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-07-16T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "d45373174af39a4cf4c94573",
       "source": "BEA",
       "title": "Direct Investment by Country and Industry",
       "at": "2027-07-20T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "c014c4510b2c099055961778",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-07-20T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "161be3e3e09d2152e9978832",
+      "source": "BLS",
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "at": "2027-07-21T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "8ec4646ecf5a34d9f1f6aa06",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-07-28T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "b61ff3e00ef64deb9c90069a",
+      "source": "BLS",
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "at": "2027-07-28T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "0f91126cb5e22a95eb625be4",
@@ -485,6 +1059,20 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "60c0db40589178d8e5ad518b",
+      "source": "BLS",
+      "title": "Employment Cost Index",
+      "at": "2027-07-30T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "16e3976be5c113bf2cf35a46",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-08-03T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "765b540f1ca4ae88530b6554",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
@@ -492,11 +1080,67 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "e31fbb0f3335e8875edf7766",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-08-05T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "da8be0178921a0f627648493",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-08-06T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "f9d5d3473e35d090a3d1493d",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-08-10T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "401e210593b912d118ae5349",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-08-11T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1f3bc2743615f2ee90fdb3e2",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-08-11T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "b8093b402d8472eafc1cba96",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-08-13T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "83f00b74c600301c3e03f4be",
+      "source": "BLS",
+      "title": "Summer Youth Labor Force",
+      "at": "2027-08-19T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "f7fab661653714b8e2ed87ea",
       "source": "BEA",
       "title": "Activities of U.S. Multinational Enterprises",
       "at": "2027-08-20T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "6b2ef3c37447ca6e29e62fea",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-08-20T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "a0a0bebff8617b5896cfb7ed",
@@ -520,6 +1164,55 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "ca821bcf05431254b7ccdcb5",
+      "source": "BLS",
+      "title": "County Employment and Wages",
+      "at": "2027-08-26T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "26eff245807d4dad4c1a7c3b",
+      "source": "BLS",
+      "title": "Current Employment Statistics Preliminary Benchmark (National)",
+      "at": "2027-08-26T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "09abe830aaea3376d764f64c",
+      "source": "BLS",
+      "title": "Current Employment Statistics Preliminary Benchmark (State and Area)",
+      "at": "2027-08-26T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "5bd866f25f360e8747c8d6e1",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-08-31T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "c60090dc94b817bb3c2a2319",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-09-01T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "f5abd38cc741297c3a709501",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-09-02T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "6b794bbf2cf4cdafc4ffb0e4",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-09-03T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "b5e0611f1b12e29bbf29f586",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
@@ -527,11 +1220,74 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "a3dc6eb7403af86ffde1991f",
+      "source": "BLS",
+      "title": "Employer Costs for Employee Compensation",
+      "at": "2027-09-09T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "02bb3e0f6923b8de4c149f95",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-09-10T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "db6213923bd27a7a6c8d305e",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-09-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "26f51736a33e19229969cc3c",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-09-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "87532259d9bd7ed6c33ef3e0",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-09-17T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "01f66a049cf14d503fc4c21e",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-09-21T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "973e3c93c505a36da294ff0c",
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2027-09-22T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "ae6049ce21667a3833a6af7a",
+      "source": "BLS",
+      "title": "Unpaid Eldercare in the United States",
+      "at": "2027-09-23T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "63b788a7d76b5daf49d02f74",
+      "source": "BLS",
+      "title": "Employee Benefits in the United States",
+      "at": "2027-09-24T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "8a10fa3c3e249083ec2afb46",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-09-29T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "a696ebb022136efe4eee1171",
@@ -562,11 +1318,74 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "0c21fc494dcd282e9902f277",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-10-05T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "afeb726de4d742153773acc1",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-10-06T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "ad49a82313861747c63ba82f",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-10-08T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "7e1f00f73ebcd52c7e4ae575",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-10-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "e1d7777d24410ddb9d16795f",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-10-14T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d79fe4fa137f06c1abb2c75d",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-10-15T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "74d6045a4f6638fb07b3590b",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-10-19T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "ecd66767b4503568b6d135c7",
+      "source": "BLS",
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "at": "2027-10-20T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "dcf2fad670c3aad2e4692315",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-10-22T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d8c9e41dd5bdc25d918fd63a",
+      "source": "BLS",
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "at": "2027-10-27T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "f0d7cda94b933de8dcc4c360",
@@ -583,11 +1402,95 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "2b242cdf8a9b5a010cb8bbda",
+      "source": "BLS",
+      "title": "Employment Cost Index",
+      "at": "2027-10-29T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "ae1e3ed059a90486db757c0b",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-11-02T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "1d78478a6236327a1ed70a89",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-11-03T14:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "2244d9f5a7f2cf8239b65843",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-11-04T12:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "9ab50ae098ffa1f200c399b4",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-11-04T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "a4091aace907ca22ee9083f5",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-11-05T12:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "55bdd59c8bc1f3a53add1f2f",
+      "source": "BLS",
+      "title": "Employer-Reported Workplace Injuries and Illnesses (Annual)",
+      "at": "2027-11-09T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "8a0319c60ac408c03a639799",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-11-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "64f8c74e143b4291dd5989b7",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-11-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "f75142b14b05c378bb9e7762",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-11-12T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "0c88956cb354ef8a5dde7acf",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-11-16T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "580289fc1a22786715d741aa",
+      "source": "BLS",
+      "title": "Occupational Requirements in the United States",
+      "at": "2027-11-19T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "11bb6f278787adacfd7d5899",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-11-19T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "d01e40d71ac047a44f9121c8",
@@ -618,11 +1521,74 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "c8a49368d012dfa45dd2d866",
+      "source": "BLS",
+      "title": "Job Openings and Labor Turnover Survey",
+      "at": "2027-12-01T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "28f689df1b40dbe2f7d5278a",
+      "source": "BLS",
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "at": "2027-12-01T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "a37fc82ce6778b49fd027d2f",
+      "source": "BLS",
+      "title": "Employment Situation",
+      "at": "2027-12-03T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "2d0fd71fecf26881ab481243",
       "source": "BEA",
       "title": "U.S. International Trade in Goods and Services",
       "at": "2027-12-07T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "4e7adfe4501bc146f2409fd0",
+      "source": "BLS",
+      "title": "Productivity and Costs",
+      "at": "2027-12-07T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "2e985ad18e08f1297eb7fdc7",
+      "source": "BLS",
+      "title": "County Employment and Wages",
+      "at": "2027-12-08T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d03c4b6354f6693bc45fa4ae",
+      "source": "BLS",
+      "title": "Employer Costs for Employee Compensation",
+      "at": "2027-12-09T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "6efc056395380a0b84bf9f51",
+      "source": "BLS",
+      "title": "Consumer Price Index",
+      "at": "2027-12-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "d0c4802a3741411c46865190",
+      "source": "BLS",
+      "title": "Real Earnings",
+      "at": "2027-12-10T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "498b361c0888dcc88f180856",
+      "source": "BLS",
+      "title": "Census of Fatal Occupational Injuries",
+      "at": "2027-12-14T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "5eda2936c1f149ea09777aa9",
@@ -632,11 +1598,39 @@
       "url": "https://www.bea.gov/news/schedule"
     },
     {
+      "id": "af16c16fff8648af44615e40",
+      "source": "BLS",
+      "title": "Producer Price Index",
+      "at": "2027-12-15T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "fa7312cbd4ee49856b598f02",
+      "source": "BLS",
+      "title": "U.S. Import and Export Price Indexes",
+      "at": "2027-12-16T13:30:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
       "id": "fa015d2b6217390818485573",
       "source": "BEA",
       "title": "U.S. International Transactions and Investment Position",
       "at": "2027-12-17T13:30:00Z",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "5cdf1a28b4c9d410d7363d80",
+      "source": "BLS",
+      "title": "State Employment and Unemployment (Monthly)",
+      "at": "2027-12-17T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
+    },
+    {
+      "id": "89435fbc3c0c73434dbe5eef",
+      "source": "BLS",
+      "title": "Work Experience of the Population (Annual)",
+      "at": "2027-12-17T15:00:00Z",
+      "url": "https://www.bls.gov/schedule/"
     },
     {
       "id": "ccd79ad258fd8d451c55c7b9",
